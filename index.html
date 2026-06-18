@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNAKE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cabinet">
+        <div id="marquee">SNAKE</div>
+
+        <div id="score-bar">
+            <div class="score-block">
+                <div class="score-label red">1UP</div>
+                <div class="score-value" id="score">00000</div>
+            </div>
+            <div class="score-block">
+                <div class="score-label">HI</div>
+                <div class="score-value" id="high-score">00000</div>
+            </div>
+        </div>
+
+        <div id="screen-bezel">
+            <div id="game-wrapper">
+                <canvas id="game-canvas" width="400" height="400"></canvas>
+                <div id="overlay">
+                    <h1 id="overlay-title">SNAKE</h1>
+                    <p id="overlay-msg"></p>
+                    <button id="start-btn">START</button>
+                </div>
+            </div>
+        </div>
+
+        <p id="hint">&#x2191;&#x2193;&#x2190;&#x2192; &middot; WASD &nbsp;|&nbsp; ESPA&Ccedil;O = pausa</p>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
